@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Grid Chase · Game Assembly</title>
+  <style>
+    :root { font: 16px system-ui, sans-serif; color: #f4f0df; background: #101e24; }
+    body { max-width: 420px; padding: 20px; margin: 0 auto; }
+    h1 { margin-bottom: 8px; }
+    canvas { width: 100%; display: block; background: #17242a; border-radius: 14px; }
+    .controls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; }
+    button { min-height: 48px; border: 0; border-radius: 8px; background: #d9b86e; font: inherit; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: wait; }
+    [data-direction="up"] { grid-column: 2; }
+    [data-direction="left"] { grid-column: 1; }
+    [data-direction="down"] { grid-column: 2; }
+    [data-direction="right"] { grid-column: 3; }
+    #error { color: #ffb6a7; }
+  </style>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <h1>Grid Chase</h1>
+  <p id="status" role="status">Starting…</p>
+  <p>Score: <strong id="score">0</strong></p>
+  <canvas id="board" aria-label="Five by five game board"></canvas>
+  <div class="controls">
+    <button data-direction="up" disabled>↑</button>
+    <button data-direction="left" disabled>←</button>
+    <button data-direction="down" disabled>↓</button>
+    <button data-direction="right" disabled>→</button>
+  </div>
+  <button id="demo" disabled>Watch automatic play</button>
+  <button id="reset" disabled>Reset</button>
+  <p id="error" role="alert" hidden></p>
+</body>
+</html>

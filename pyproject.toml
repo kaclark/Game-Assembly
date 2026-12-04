@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-assembly"
+version = "0.1.0"
+description = "A small Pyodide game runtime and browser rendering toolkit"
+requires-python = ">=3.12"
+license = "MIT"
+
+[project.scripts]
+game-assembly = "game_assembly.build:main"
+
+[tool.setuptools.package-data]
+game_assembly = ["static/*"]

@@ -1,0 +1,4 @@
+.ga-card { box-sizing: border-box; display: inline-flex; align-items: flex-start; justify-content: flex-start; width: clamp(38px, 11vw, 72px); aspect-ratio: .71; padding: .35em; border: 1px solid #d9d9d9; border-radius: .35em; background: #fffdf5; color: #1d3024; font: 700 clamp(18px, 4vw, 26px)/1 sans-serif; box-shadow: 1px 3px 0 #0004; }
+.ga-card-red { color: #ad3c45; }
+.ga-card-back { justify-content: center; align-items: center; background: repeating-linear-gradient(45deg, #275641 0 3px, #193f30 3px 6px); color: #d9e6d4; }
+.ga-card-back::after { content: "♠"; }

@@ -1,0 +1,6 @@
+{
+  "web": "web",
+  "sources": ["game.py"],
+  "assets": {},
+  "entry": {"module": "game", "factory": "create_game"}
+}
